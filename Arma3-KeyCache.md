@@ -23,7 +23,7 @@ In this case a translation is the conversion from a key to a value.
 
 # Security
 * By integrating the sample CfgRemoteExec, KeyCache's functions are blocked from being directly called from another machine. Only the server can directly directly call functions on clients.
-* In `config.hpp`, uncommenting `__keyCache_security_publicVariableOverwriteMitigation` will place all used global variables in the localNamespace rather than missionNamespace.
+* In `CaSe\Addons\core\modSettings.hpp`, uncommenting `__keyCache_security_publicVariableOverwriteMitigation` will place all used global variables in the localNamespace rather than missionNamespace.
 
 # Overhead
 Caching is trades memory and some computation for refetching or recalculating the value.
